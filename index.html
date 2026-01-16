@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UB Security & Marshals Portal</title>
+    <style>
+        :root {
+            --ub-red: #8B0000;
+            --ub-gold: #FFD700;
+            --dark: #222;
+            --light: #f4f4f4;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            background-color: var(--light);
+        }
+
+        /* Header Styling */
+        header {
+            background-color: var(--ub-red);
+            color: white;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 4px solid var(--ub-gold);
+        }
+
+        .emergency-btn {
+            background-color: white;
+            color: var(--ub-red);
+            padding: 10px 20px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+
+        /* Main Content */
+        .container {
+            padding: 2rem 5%;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            color: var(--ub-red);
+            margin-top: 0;
+            border-bottom: 2px solid var(--ub-gold);
+            padding-bottom: 10px;
+        }
+
+        .btn-action {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 8px 15px;
+            background: var(--ub-red);
+            color: white;
+            text-decoration: none;
+            border-radius: 4px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 600px) {
+            header { flex-direction: column; text-align: center; }
+            .emergency-btn { margin-top: 10px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div>
+        <h1>University of Baguio</h1>
+        <p>Security & Marshals Office</p>
+    </div>
+    <a href="tel:911" class="emergency-btn">EMERGENCY HOTLINE</a>
+</header>
+
+<div class="container">
+    <div class="card">
+        <h3>Report an Incident</h3>
+        <p>Report suspicious activity, accidents, or security concerns directly to the marshals.</p>
+        <a href="#" class="btn-action">Submit Report</a>
+    </div>
+
+    <div class="card">
+        <h3>Lost and Found</h3>
+        <p>Search for missing items or report an item you found on campus grounds.</p>
+        <a href="#" class="btn-action">Browse Items</a>
+    </div>
+
+    <div class="card">
+        <h3>Safety Map</h3>
+        <p>View designated parking areas, emergency exits, and marshal posts.</p>
+        <a href="#" class="btn-action">View Map</a>
+    </div>
+
+    <div class="card">
+        <h3>Campus Advisories</h3>
+        <p>Current Traffic: <b>Moderate</b><br>
+           Weather: <b>Foggy / Rain Expected</b></p>
+        <a href="#" class="btn-action">Read Updates</a>
+    </div>
+</div>
+
+</body>
+</html>
